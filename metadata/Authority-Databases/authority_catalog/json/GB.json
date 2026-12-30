@@ -1,0 +1,39 @@
+{
+    "GB0109": {
+        "authorityID": "CA0008134",
+        "vol": "GB078",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "徑山集",
+        "juans": 3,
+        "cjk_chars": 18951,
+        "en_words": 6,
+        "byline": "明 釋宗淨集",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "釋宗淨",
+                "id": "A000589"
+            }
+        ]
+    },
+    "GBa001": {
+        "authorityID": "CA0008133",
+        "vol": "GB000",
+        "type": "non-textbody",
+        "title": "中國佛寺志編輯說明",
+        "juans": 1,
+        "cjk_chars": 419,
+        "en_words": 63,
+        "byline": "財團法人佛教電子佛典基金會",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "財團法人佛教電子佛典基金會"
+            }
+        ]
+    }
+}

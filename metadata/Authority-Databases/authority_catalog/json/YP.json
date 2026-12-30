@@ -1,0 +1,907 @@
+{
+    "YP0001": {
+        "authorityID": "CA0008697",
+        "vol": "YP01",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "金剛般若波羅密經講記",
+        "juans": 4,
+        "cjk_chars": 106601,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0002": {
+        "authorityID": "CA0008698",
+        "vol": "YP01",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "金剛經概要",
+        "juans": 1,
+        "cjk_chars": 28624,
+        "en_words": 8,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0003": {
+        "authorityID": "CA0008699",
+        "vol": "YP01",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "金光明經空品講記",
+        "juans": 4,
+        "cjk_chars": 45023,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0004": {
+        "authorityID": "CA0008700",
+        "vol": "YP02",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "般若波羅密多心經講記",
+        "juans": 3,
+        "cjk_chars": 51946,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0005": {
+        "authorityID": "CA0008701",
+        "vol": "YP02",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "般若波羅密多心經講記",
+        "juans": 10,
+        "cjk_chars": 55057,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0006": {
+        "authorityID": "CA0008702",
+        "vol": "YP02",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "心經十二講",
+        "juans": 12,
+        "cjk_chars": 63174,
+        "en_words": 12,
+        "byline": "日本 高神覺昇著　民國 釋演培．關凱圖合譯",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "高神覺昇",
+                "id": "A048744"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            },
+            {
+                "name": "關凱圖",
+                "id": "A048745"
+            }
+        ]
+    },
+    "YP0007": {
+        "authorityID": "CA0008703",
+        "vol": "YP03",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "佛說十善業道經講記",
+        "juans": 4,
+        "cjk_chars": 93704,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0008": {
+        "authorityID": "CA0008704",
+        "vol": "YP03",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "佛說八大人覺經講記",
+        "juans": 1,
+        "cjk_chars": 25203,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0009": {
+        "authorityID": "CA0008705",
+        "vol": "YP03",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "大寶積妙慧童女經講記",
+        "juans": 4,
+        "cjk_chars": 84014,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0010": {
+        "authorityID": "CA0008706",
+        "vol": "YP04",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "勝鬘師子吼一乘大方便方廣經講記",
+        "juans": 5,
+        "cjk_chars": 197545,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0011": {
+        "authorityID": "CA0008710",
+        "vol": "YP05..YP06",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "維摩詰所說經講記",
+        "juans": 15,
+        "cjk_chars": 397216,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0012": {
+        "authorityID": "CA0008711",
+        "vol": "YP07",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "解深密經語體釋",
+        "juans": 9,
+        "cjk_chars": 253993,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0013": {
+        "authorityID": "CA0008712",
+        "vol": "YP08",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "佛說彌勒大成佛經講記",
+        "juans": 4,
+        "cjk_chars": 184274,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0014": {
+        "authorityID": "CA0008713",
+        "vol": "YP09",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "華嚴經普賢行願品講記",
+        "juans": 5,
+        "cjk_chars": 160474,
+        "en_words": 2,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0015": {
+        "authorityID": "CA0008714",
+        "vol": "YP10",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "觀世音菩薩普門品講記",
+        "juans": 4,
+        "cjk_chars": 89867,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0016": {
+        "authorityID": "CA0008715",
+        "vol": "YP10",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "藥師經講記",
+        "juans": 4,
+        "cjk_chars": 115511,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0017": {
+        "authorityID": "CA0008716",
+        "vol": "YP11",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "六祖壇經講記",
+        "juans": 11,
+        "cjk_chars": 180052,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0018": {
+        "authorityID": "CA0008717",
+        "vol": "YP12",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "梵網經菩薩戒本講記",
+        "juans": 7,
+        "cjk_chars": 305902,
+        "en_words": 2,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0019": {
+        "authorityID": "CA0008718",
+        "vol": "YP13",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "毘尼日用切要講記",
+        "juans": 2,
+        "cjk_chars": 71728,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0020": {
+        "authorityID": "CA0008719",
+        "vol": "YP13",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "八關齋戒十講",
+        "juans": 12,
+        "cjk_chars": 42588,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0021": {
+        "authorityID": "CA0008720",
+        "vol": "YP14",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "異部宗輪論語體釋",
+        "juans": 3,
+        "cjk_chars": 80912,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0022": {
+        "authorityID": "CA0008730",
+        "vol": "YP15",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "入中論頌講記",
+        "juans": 5,
+        "cjk_chars": 236280,
+        "en_words": 1,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0023": {
+        "authorityID": "CA0008731",
+        "vol": "YP16..YP18",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "俱舍論頌講記",
+        "juans": 10,
+        "cjk_chars": 523624,
+        "en_words": 26,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0024": {
+        "authorityID": "CA0008732",
+        "vol": "YP19",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "唯識二十頌講記",
+        "juans": 2,
+        "cjk_chars": 35858,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0025": {
+        "authorityID": "CA0008733",
+        "vol": "YP19",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "八識規矩頌講記",
+        "juans": 6,
+        "cjk_chars": 129595,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0026": {
+        "authorityID": "CA0008734",
+        "vol": "YP20..YP24",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "成唯識論講記",
+        "juans": 10,
+        "cjk_chars": 999597,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0027": {
+        "authorityID": "CA0008735",
+        "vol": "YP25",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "慈悲三昧水懺講記",
+        "juans": 3,
+        "cjk_chars": 241009,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0028": {
+        "authorityID": "CA0008736",
+        "vol": "YP26",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "勸發菩提心文講記",
+        "juans": 4,
+        "cjk_chars": 104715,
+        "en_words": 12,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0029": {
+        "authorityID": "CA0008737",
+        "vol": "YP27..YP28",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "成佛之道偈頌講記",
+        "juans": 10,
+        "cjk_chars": 446057,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0030": {
+        "authorityID": "CA0008747",
+        "vol": "YP29",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "大乘佛教思想論",
+        "juans": 3,
+        "cjk_chars": 205417,
+        "en_words": 603,
+        "byline": "日本 木村泰賢著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1881,
+        "time_to": 1930,
+        "contributors": [
+            {
+                "name": "木村泰賢",
+                "id": "A024424"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0031": {
+        "authorityID": "CA0008748",
+        "vol": "YP30",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "小乘佛教思想論",
+        "juans": 7,
+        "cjk_chars": 240532,
+        "en_words": 2934,
+        "byline": "日本 木村泰賢著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1881,
+        "time_to": 1930,
+        "contributors": [
+            {
+                "name": "木村泰賢",
+                "id": "A024424"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0032": {
+        "authorityID": "CA0008749",
+        "vol": "YP31",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "天臺性具思想論",
+        "juans": 3,
+        "cjk_chars": 122071,
+        "byline": "日本 安藤俊雄著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1909,
+        "time_to": 1973,
+        "contributors": [
+            {
+                "name": "安藤俊雄",
+                "id": "A023696"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0033": {
+        "authorityID": "CA0008750",
+        "vol": "YP31",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "瑜伽師地論解題",
+        "juans": 1,
+        "cjk_chars": 4235,
+        "en_words": 1,
+        "byline": "日本 左伯定胤著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1867,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "左伯定胤",
+                "id": "A000448"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0034": {
+        "authorityID": "CA0008751",
+        "vol": "YP31",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "攝大乘論解題",
+        "juans": 1,
+        "cjk_chars": 7127,
+        "byline": "日本 左伯定胤．保坂玉泉合著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1887,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "左伯定胤",
+                "id": "A000448"
+            },
+            {
+                "name": "保坂玉泉",
+                "id": "A024518"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0035": {
+        "authorityID": "CA0008752",
+        "vol": "YP31",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "阿利安文化與佛教的成立",
+        "juans": 1,
+        "cjk_chars": 11232,
+        "en_words": 223,
+        "byline": "日本 宮本正尊著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1893,
+        "time_to": 1983,
+        "contributors": [
+            {
+                "name": "宮本正尊",
+                "id": "A024370"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0036": {
+        "authorityID": "CA0008753",
+        "vol": "YP31",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "中論相關性的論理",
+        "juans": 1,
+        "cjk_chars": 11423,
+        "byline": "日本 安藤俊雄著　民國 釋演培譯",
+        "dynasty": "民國",
+        "time_from": 1909,
+        "time_to": 1973,
+        "contributors": [
+            {
+                "name": "安藤俊雄",
+                "id": "A023696"
+            },
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0037": {
+        "authorityID": "CA0008754",
+        "vol": "YP32",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "三寶歌解說",
+        "juans": 1,
+        "cjk_chars": 35435,
+        "en_words": 82,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0038": {
+        "authorityID": "CA0008755",
+        "vol": "YP32",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "佛教的緣起觀",
+        "juans": 18,
+        "cjk_chars": 110886,
+        "en_words": 10,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0039": {
+        "authorityID": "CA0008756",
+        "vol": "YP33",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "印度部派佛教思想觀",
+        "juans": 12,
+        "cjk_chars": 125786,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0040": {
+        "authorityID": "CA0008757",
+        "vol": "YP33",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "人間佛陀",
+        "juans": 4,
+        "cjk_chars": 69039,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0041": {
+        "authorityID": "CA0008758",
+        "vol": "YP34",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "識法相及其思想演變",
+        "juans": 13,
+        "cjk_chars": 112574,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YP0042": {
+        "authorityID": "CA0008759",
+        "vol": "YP34",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "業及依業而有的輪迴",
+        "juans": 4,
+        "cjk_chars": 43829,
+        "en_words": 14,
+        "byline": "民國 釋演培著",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1996,
+        "contributors": [
+            {
+                "name": "釋演培",
+                "id": "A024062"
+            }
+        ]
+    },
+    "YPa001": {
+        "authorityID": "CA0008694",
+        "vol": "YP00",
+        "type": "non-textbody",
+        "category": "新編部類",
+        "title": "演培長老傳略",
+        "juans": 1,
+        "cjk_chars": 6177,
+        "en_words": 5,
+        "byline": "演培法師全集出版委員會",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "演培法師全集出版委員會"
+            }
+        ]
+    },
+    "YPa002": {
+        "authorityID": "CA0008695",
+        "vol": "YP00",
+        "type": "non-textbody",
+        "category": "新編部類",
+        "title": "演培法師全集．出版緣起",
+        "juans": 1,
+        "cjk_chars": 2633,
+        "en_words": 6,
+        "byline": "演培法師全集出版委員會",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "演培法師全集出版委員會"
+            }
+        ]
+    },
+    "YPa003": {
+        "authorityID": "CA0008696",
+        "vol": "YP00",
+        "type": "non-textbody",
+        "category": "新編部類",
+        "title": "演培法師全集．序文",
+        "juans": 1,
+        "cjk_chars": 8602,
+        "byline": "演培法師全集出版委員會",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "演培法師全集出版委員會"
+            }
+        ]
+    }
+}

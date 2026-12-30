@@ -1,0 +1,1420 @@
+{
+    "G1222": {
+        "authorityID": "CA0008091",
+        "vol": "G052",
+        "type": "textbody",
+        "category": "密教部類",
+        "title": "一字頂輪王瑜伽經",
+        "juans": 1,
+        "cjk_chars": 2668,
+        "byline": "唐 不空譯",
+        "dynasty": "唐",
+        "time_from": 618,
+        "time_to": 907,
+        "contributors": [
+            {
+                "name": "不空",
+                "id": "A000095"
+            }
+        ]
+    },
+    "G1977": {
+        "authorityID": "CA0008092",
+        "vol": "G069",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "科始終心要",
+        "juans": 1,
+        "cjk_chars": 304,
+        "byline": "唐 湛然述",
+        "dynasty": "唐",
+        "time_from": 618,
+        "time_to": 907,
+        "contributors": [
+            {
+                "name": "湛然",
+                "id": "A001307"
+            }
+        ]
+    },
+    "G2073": {
+        "authorityID": "CA0008093",
+        "vol": "G083",
+        "type": "textbody",
+        "category": "事彙部類",
+        "title": "大明太宗文皇帝御製文殊讚",
+        "juans": 1,
+        "cjk_chars": 432,
+        "byline": "明 太宗御製",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "明太宗",
+                "id": "A000149"
+            }
+        ]
+    },
+    "G2075": {
+        "authorityID": "CA0008094",
+        "vol": "G083",
+        "type": "textbody",
+        "category": "事彙部類",
+        "title": "御製釋迦牟尼佛讚",
+        "juans": 1,
+        "cjk_chars": 428,
+        "byline": "明 太宗御製",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "明太宗",
+                "id": "A000149"
+            }
+        ]
+    },
+    "G2084": {
+        "authorityID": "CA0008095",
+        "vol": "G084",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "坐禪箴",
+        "juans": 1,
+        "cjk_chars": 111,
+        "byline": "日本 道元撰",
+        "contributors": [
+            {
+                "name": "道元",
+                "id": "A001499"
+            }
+        ]
+    },
+    "G2086": {
+        "authorityID": "CA0008096",
+        "vol": "G084",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "三根坐禪說",
+        "juans": 1,
+        "cjk_chars": 436,
+        "byline": "日本 瑩山撰",
+        "contributors": [
+            {
+                "name": "瑩山",
+                "id": "A001758"
+            }
+        ]
+    },
+    "G2202": {
+        "authorityID": "CA0008707",
+        "vol": "G086",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "六祖壇經（惠昕原本）",
+        "juans": 2,
+        "cjk_chars": 14938,
+        "byline": "宋 惠昕編",
+        "dynasty": "宋",
+        "time_from": 960,
+        "time_to": 1127,
+        "contributors": [
+            {
+                "name": "惠昕",
+                "id": "A010875"
+            }
+        ]
+    },
+    "G2203": {
+        "authorityID": "CA0008708",
+        "vol": "G086",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "六祖大師法寶壇經（曹溪原本）",
+        "juans": 1,
+        "cjk_chars": 26964,
+        "byline": "唐 法海集",
+        "dynasty": "唐",
+        "time_from": 618,
+        "time_to": 907,
+        "contributors": [
+            {
+                "name": "法海",
+                "id": "A011235"
+            }
+        ]
+    },
+    "G2241": {
+        "authorityID": "CA0008709",
+        "vol": "G103",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "維摩詰所說經直疏",
+        "juans": 3,
+        "cjk_chars": 88971,
+        "byline": "明 通潤撰",
+        "dynasty": "明",
+        "time_from": 1565,
+        "time_to": 1624,
+        "contributors": [
+            {
+                "name": "通潤",
+                "id": "A001156"
+            }
+        ]
+    },
+    "G2250": {
+        "authorityID": "CA0008626",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "南山律在家備覽略編",
+        "juans": 4,
+        "cjk_chars": 129424,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2251": {
+        "authorityID": "CA0008627",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律含註戒本隨講別錄",
+        "juans": 1,
+        "cjk_chars": 16679,
+        "en_words": 3,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2252": {
+        "authorityID": "CA0008628",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律含註戒本科",
+        "juans": 1,
+        "cjk_chars": 7613,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2253": {
+        "authorityID": "CA0008629",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律含註戒本疏略科",
+        "juans": 1,
+        "cjk_chars": 1586,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2254": {
+        "authorityID": "CA0008630",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律含註戒本略釋",
+        "juans": 1,
+        "cjk_chars": 4024,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2255": {
+        "authorityID": "CA0008650",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律刪補隨機羯磨隨講別錄",
+        "juans": 1,
+        "cjk_chars": 31907,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2256": {
+        "authorityID": "CA0008631",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律刪補隨機羯磨疏略科",
+        "juans": 1,
+        "cjk_chars": 2972,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2257": {
+        "authorityID": "CA0008632",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "事鈔持犯方軌篇表記",
+        "juans": 1,
+        "cjk_chars": 10578,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2258": {
+        "authorityID": "CA0008651",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "事鈔略科",
+        "juans": 1,
+        "cjk_chars": 5470,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2259": {
+        "authorityID": "CA0008652",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "事鈔戒業疏科別錄合冊",
+        "juans": 1,
+        "cjk_chars": 15146,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2260": {
+        "authorityID": "CA0008653",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "律鈔宗要隨講別錄",
+        "juans": 1,
+        "cjk_chars": 6867,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2261": {
+        "authorityID": "CA0008654",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律比丘尼鈔科",
+        "juans": 1,
+        "cjk_chars": 9451,
+        "en_words": 1,
+        "byline": "民國 弘一重編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2262": {
+        "authorityID": "CA0008655",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "梵網經菩薩戒本淺釋",
+        "juans": 1,
+        "cjk_chars": 1358,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2263": {
+        "authorityID": "CA0008656",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "梵網十重戒諸疏所判罪相緩急異同表",
+        "juans": 1,
+        "cjk_chars": 1049,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2264": {
+        "authorityID": "CA0008657",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "梵網經賢首疏盜戒第六種類輕重門科表",
+        "juans": 1,
+        "cjk_chars": 667,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2265": {
+        "authorityID": "CA0008658",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "菩薩戒本宗要表科",
+        "juans": 1,
+        "cjk_chars": 1284,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2266": {
+        "authorityID": "CA0008659",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "梵網經古跡記科表",
+        "juans": 1,
+        "cjk_chars": 9314,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2267": {
+        "authorityID": "CA0008660",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "釋門歸敬儀擷錄",
+        "juans": 1,
+        "cjk_chars": 7065,
+        "byline": "民國 弘一錄",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2268": {
+        "authorityID": "CA0008633",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "授三歸依大意",
+        "juans": 1,
+        "cjk_chars": 812,
+        "byline": "民國 弘一錄",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2269": {
+        "authorityID": "CA0008634",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "釋門歸敬儀科",
+        "juans": 1,
+        "cjk_chars": 3162,
+        "byline": "民國 弘一錄",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2270": {
+        "authorityID": "CA0008635",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "律學要略",
+        "juans": 1,
+        "cjk_chars": 7265,
+        "byline": "民國 弘一講",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2271": {
+        "authorityID": "CA0008636",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "菩薩瓔珞經自誓受菩薩五重戒法",
+        "juans": 1,
+        "cjk_chars": 1249,
+        "byline": "民國 弘一錄",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2272": {
+        "authorityID": "CA0008637",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "僧尼十種受法料簡圖",
+        "juans": 1,
+        "cjk_chars": 1103,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2273": {
+        "authorityID": "CA0008638",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "剃髮儀式",
+        "juans": 1,
+        "cjk_chars": 3715,
+        "byline": "民國 弘一編",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2274": {
+        "authorityID": "CA0008639",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "表無表章科",
+        "juans": 1,
+        "cjk_chars": 953,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2275": {
+        "authorityID": "CA0008640",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "盜戒釋相概略問答",
+        "juans": 1,
+        "cjk_chars": 3534,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2276": {
+        "authorityID": "CA0008641",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "南山律苑雜錄",
+        "juans": 1,
+        "cjk_chars": 8306,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2277": {
+        "authorityID": "CA0008642",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "毗柰耶質疑編",
+        "juans": 1,
+        "cjk_chars": 2455,
+        "byline": "民國 弘一答",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2278": {
+        "authorityID": "CA0008643",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "青年佛徒應注意的四項",
+        "juans": 1,
+        "cjk_chars": 2742,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2279": {
+        "authorityID": "CA0008644",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "人生之最後",
+        "juans": 1,
+        "cjk_chars": 1907,
+        "byline": "民國 弘一講",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2280": {
+        "authorityID": "CA0008645",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "根本說一切有部毗柰耶犯相摘記",
+        "juans": 1,
+        "cjk_chars": 11350,
+        "byline": "民國 弘一集",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2281": {
+        "authorityID": "CA0008646",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "根本說一切有部毗柰耶自行抄",
+        "juans": 1,
+        "cjk_chars": 6373,
+        "byline": "民國 弘一集",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2282": {
+        "authorityID": "CA0008647",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "學根本說一切有部律入門次第",
+        "juans": 1,
+        "cjk_chars": 907,
+        "byline": "民國 弘一撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2283": {
+        "authorityID": "CA0008648",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "四分律比丘戒相表記校註",
+        "juans": 1,
+        "cjk_chars": 4993,
+        "byline": "民國 弘一述",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2284": {
+        "authorityID": "CA0008649",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "律部類",
+        "title": "榑桑國藏古袈裟圖",
+        "juans": 1,
+        "cjk_chars": 876,
+        "byline": "民國 弘一錄",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1942,
+        "contributors": [
+            {
+                "name": "弘一",
+                "id": "A000236"
+            }
+        ]
+    },
+    "G2285": {
+        "authorityID": "CA0008721",
+        "vol": "G104",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "大乘止觀述記",
+        "juans": 20,
+        "cjk_chars": 156591,
+        "byline": "民國 諦閑說",
+        "dynasty": "民國",
+        "time_from": 1858,
+        "time_to": 1932,
+        "contributors": [
+            {
+                "name": "諦閑",
+                "id": "A001825"
+            }
+        ]
+    },
+    "G2302": {
+        "authorityID": "CA0008686",
+        "vol": "G114..G118",
+        "type": "textbody",
+        "category": "事彙部類",
+        "title": "佛學名相彙解",
+        "juans": 68,
+        "cjk_chars": 619148,
+        "en_words": 71,
+        "byline": "明 沙門寂照編",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "寂照",
+                "id": "A048441"
+            }
+        ]
+    },
+    "G2316": {
+        "authorityID": "CA0008722",
+        "vol": "G121",
+        "type": "textbody",
+        "category": "密教部類",
+        "title": "楞嚴經妙心疏",
+        "juans": 10,
+        "cjk_chars": 340768,
+        "byline": "民國 守培疏",
+        "dynasty": "民國",
+        "time_from": 1884,
+        "time_to": 1955,
+        "contributors": [
+            {
+                "name": "守培",
+                "id": "A023620"
+            }
+        ]
+    },
+    "G2331": {
+        "authorityID": "CA0008723",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "佛說盂蘭盆經疏摘要",
+        "juans": 1,
+        "cjk_chars": 11627,
+        "byline": "清 通理述",
+        "dynasty": "清",
+        "time_from": 1701,
+        "time_to": 1782,
+        "contributors": [
+            {
+                "name": "通理",
+                "id": "A001152"
+            }
+        ]
+    },
+    "G2334": {
+        "authorityID": "CA0008724",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "密教部類",
+        "title": "楞嚴經觀音圓通章講章",
+        "juans": 1,
+        "cjk_chars": 38438,
+        "byline": "民國 紹三講",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "紹三",
+                "id": "A049519"
+            }
+        ]
+    },
+    "G2335": {
+        "authorityID": "CA0008725",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "密教部類",
+        "title": "楞嚴經大勢至菩薩念佛圓通章講義",
+        "juans": 1,
+        "cjk_chars": 9865,
+        "byline": "民國 靜權述",
+        "dynasty": "民國",
+        "time_from": 1881,
+        "time_to": 1960,
+        "contributors": [
+            {
+                "name": "靜權",
+                "id": "A049520"
+            }
+        ]
+    },
+    "G2337": {
+        "authorityID": "CA0008726",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "觀普賢菩薩行法經箋註",
+        "juans": 4,
+        "cjk_chars": 43161,
+        "byline": "民國 丁福保註",
+        "dynasty": "民國",
+        "time_from": 1874,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "丁福保",
+                "id": "A007851"
+            }
+        ]
+    },
+    "G2338": {
+        "authorityID": "CA0008727",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "無量義經箋註",
+        "juans": 4,
+        "cjk_chars": 52029,
+        "byline": "民國 丁福保註",
+        "dynasty": "民國",
+        "time_from": 1874,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "丁福保",
+                "id": "A007851"
+            }
+        ]
+    },
+    "G2339": {
+        "authorityID": "CA0008728",
+        "vol": "G124",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "維摩詰不思議經集注",
+        "juans": 10,
+        "cjk_chars": 127199,
+        "byline": "民國 李翊灼輯",
+        "dynasty": "民國",
+        "time_from": 1881,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "李翊灼",
+                "id": "A046450"
+            }
+        ]
+    },
+    "G2351": {
+        "authorityID": "CA0008729",
+        "vol": "G127",
+        "type": "textbody",
+        "category": "大集部類",
+        "title": "地藏菩薩本願經演孝疏",
+        "juans": 3,
+        "cjk_chars": 91403,
+        "byline": "民國 知性述",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "知性",
+                "id": "A049521"
+            }
+        ]
+    },
+    "G2352": {
+        "authorityID": "CA0008738",
+        "vol": "G127",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "楞伽阿跋多羅寶經科解",
+        "juans": 10,
+        "cjk_chars": 231906,
+        "byline": "明 真貴述",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "真貴",
+                "id": "A000956"
+            }
+        ]
+    },
+    "G2379": {
+        "authorityID": "CA0008739",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "藥師經疏鈔擇要",
+        "juans": 3,
+        "cjk_chars": 66417,
+        "byline": "清 伯亭疏鈔　普霦擇要",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "伯亭",
+                "id": "A001959"
+            },
+            {
+                "name": "普霦",
+                "id": "A049893"
+            }
+        ]
+    },
+    "G2380": {
+        "authorityID": "CA0008740",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "藥師經義述",
+        "juans": 1,
+        "cjk_chars": 22081,
+        "byline": "民國 周演濟述",
+        "dynasty": "民國",
+        "time_from": 1911,
+        "contributors": [
+            {
+                "name": "周演濟",
+                "id": "A049894"
+            }
+        ]
+    },
+    "G2381": {
+        "authorityID": "CA0008741",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "佛說八大人覺經講註",
+        "juans": 1,
+        "cjk_chars": 20879,
+        "byline": "民國 寶靜述",
+        "dynasty": "民國",
+        "time_from": 1900,
+        "time_to": 1940,
+        "contributors": [
+            {
+                "name": "寶靜",
+                "id": "A006232"
+            }
+        ]
+    },
+    "G2382": {
+        "authorityID": "CA0008742",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "涅槃部類",
+        "title": "佛遺教經講義",
+        "juans": 1,
+        "cjk_chars": 25258,
+        "byline": "民國 寶靜述",
+        "dynasty": "民國",
+        "time_from": 1900,
+        "time_to": 1940,
+        "contributors": [
+            {
+                "name": "寶靜",
+                "id": "A006232"
+            }
+        ]
+    },
+    "G2383": {
+        "authorityID": "CA0008743",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "華嚴部類",
+        "title": "普賢行願品頌疏",
+        "juans": 1,
+        "cjk_chars": 8572,
+        "byline": "民國 周演濟述",
+        "dynasty": "民國",
+        "time_from": 1911,
+        "contributors": [
+            {
+                "name": "周演濟",
+                "id": "A049894"
+            }
+        ]
+    },
+    "G2384": {
+        "authorityID": "CA0008744",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "經集部類",
+        "title": "佛說灌佛經疏",
+        "juans": 1,
+        "cjk_chars": 19356,
+        "byline": "民國 周演濟述",
+        "dynasty": "民國",
+        "time_from": 1911,
+        "contributors": [
+            {
+                "name": "周演濟",
+                "id": "A049894"
+            }
+        ]
+    },
+    "G2385": {
+        "authorityID": "CA0008745",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "寶積部類",
+        "title": "佛說如幻三摩地無量印法門經疏",
+        "juans": 1,
+        "cjk_chars": 20718,
+        "byline": "民國 周演濟述",
+        "dynasty": "民國",
+        "time_from": 1911,
+        "contributors": [
+            {
+                "name": "周演濟",
+                "id": "A049894"
+            }
+        ]
+    },
+    "G2388": {
+        "authorityID": "CA0008746",
+        "vol": "G131",
+        "type": "textbody",
+        "category": "般若部類",
+        "title": "大般若波羅蜜多經叙",
+        "juans": 4,
+        "cjk_chars": 36033,
+        "byline": "民國 歐陽漸叙",
+        "dynasty": "民國",
+        "time_from": 1871,
+        "time_to": 1943,
+        "contributors": [
+            {
+                "name": "歐陽漸",
+                "id": "A004828"
+            }
+        ]
+    },
+    "G2517": {
+        "authorityID": "CA0008665",
+        "vol": "G148",
+        "type": "textbody",
+        "category": "論集部類",
+        "title": "菩提道次第論攝頌",
+        "juans": 1,
+        "cjk_chars": 1398,
+        "byline": "宗喀巴大士造　民國 法尊譯",
+        "dynasty": "民國",
+        "time_from": 1903,
+        "time_to": 1980,
+        "contributors": [
+            {
+                "name": "宗喀巴大士",
+                "id": "A023413"
+            },
+            {
+                "name": "法尊",
+                "id": "A004774"
+            }
+        ]
+    },
+    "G2518": {
+        "authorityID": "CA0008666",
+        "vol": "G148",
+        "type": "textbody",
+        "category": "論集部類",
+        "title": "菩提道燈論",
+        "juans": 1,
+        "cjk_chars": 1644,
+        "byline": "阿底峽尊者造　民國 法尊譯",
+        "dynasty": "民國",
+        "time_from": 1903,
+        "time_to": 1980,
+        "contributors": [
+            {
+                "name": "阿底峽尊者",
+                "id": "A015038"
+            },
+            {
+                "name": "法尊",
+                "id": "A004774"
+            }
+        ]
+    },
+    "G2550": {
+        "authorityID": "CA0008667",
+        "vol": "G150",
+        "type": "textbody",
+        "category": "論集部類",
+        "title": "集量論頌",
+        "juans": 1,
+        "cjk_chars": 6180,
+        "en_words": 1,
+        "byline": "陳那論師造　民國 法尊譯",
+        "dynasty": "民國",
+        "time_from": 1903,
+        "time_to": 1980,
+        "contributors": [
+            {
+                "name": "陳那論師",
+                "id": "A001162"
+            },
+            {
+                "name": "法尊",
+                "id": "A004774"
+            }
+        ]
+    },
+    "G2551": {
+        "authorityID": "CA0008668",
+        "vol": "G150",
+        "type": "textbody",
+        "category": "論集部類",
+        "title": "釋量論",
+        "juans": 4,
+        "cjk_chars": 30473,
+        "byline": "法稱論師造　民國 法尊譯",
+        "dynasty": "民國",
+        "time_from": 1903,
+        "time_to": 1980,
+        "contributors": [
+            {
+                "name": "法稱論師",
+                "id": "A000734"
+            },
+            {
+                "name": "法尊",
+                "id": "A004774"
+            }
+        ]
+    },
+    "G2559": {
+        "authorityID": "CA0008689",
+        "vol": "G151",
+        "type": "textbody",
+        "category": "中觀部類",
+        "title": "十二門論講話",
+        "juans": 1,
+        "cjk_chars": 35387,
+        "byline": "民國 慈航述",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1954,
+        "contributors": [
+            {
+                "name": "慈航",
+                "id": "A019748"
+            }
+        ]
+    },
+    "G2589": {
+        "authorityID": "CA0008690",
+        "vol": "G155",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "法寶壇經解義",
+        "juans": 2,
+        "cjk_chars": 56171,
+        "byline": "民國 許聖可著",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "許聖可",
+                "id": "A048746"
+            }
+        ]
+    },
+    "G2590": {
+        "authorityID": "CA0008691",
+        "vol": "G155",
+        "type": "textbody",
+        "category": "禪宗部類",
+        "title": "六祖大師法寶壇經箋註",
+        "juans": 13,
+        "cjk_chars": 148717,
+        "byline": "民國 丁福保註",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1952,
+        "contributors": [
+            {
+                "name": "丁福保",
+                "id": "A007851"
+            }
+        ]
+    },
+    "G2594": {
+        "authorityID": "CA0008692",
+        "vol": "G157",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "修習止觀坐禪法要講述",
+        "juans": 1,
+        "cjk_chars": 99307,
+        "byline": "民國 寶靜述",
+        "dynasty": "民國",
+        "time_from": 1900,
+        "time_to": 1940,
+        "contributors": [
+            {
+                "name": "寶靜",
+                "id": "A006232"
+            }
+        ]
+    },
+    "G2600": {
+        "authorityID": "CA0008687",
+        "vol": "G157",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "始終心要義記",
+        "juans": 1,
+        "cjk_chars": 6329,
+        "byline": "民國 倓虛述",
+        "dynasty": "民國",
+        "time_from": 1875,
+        "time_to": 1963,
+        "contributors": [
+            {
+                "name": "倓虛",
+                "id": "A007866"
+            }
+        ]
+    },
+    "G2601": {
+        "authorityID": "CA0008693",
+        "vol": "G157",
+        "type": "textbody",
+        "category": "法華部類",
+        "title": "天台傳佛心印記註釋要",
+        "juans": 2,
+        "cjk_chars": 39923,
+        "byline": "民國 倓虛釋要",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "time_to": 1963,
+        "contributors": [
+            {
+                "name": "倓虛",
+                "id": "A007866"
+            }
+        ]
+    },
+    "G2619": {
+        "authorityID": "CA0008688",
+        "vol": "G160",
+        "type": "textbody",
+        "category": "史傳部類",
+        "title": "宗喀巴大師傳",
+        "juans": 1,
+        "cjk_chars": 5010,
+        "en_words": 188,
+        "byline": "民國 張建木述",
+        "dynasty": "民國",
+        "time_from": 1917,
+        "time_to": 1989,
+        "contributors": [
+            {
+                "name": "張建木",
+                "id": "A048442"
+            }
+        ]
+    }
+}

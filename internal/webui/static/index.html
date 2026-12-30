@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>卍境 · CBETA 电子佛藏 | 禅境佛典数据库</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body data-theme="dark" data-reader-theme="ink">
+
+<!-- Reusable Buddhist / UI SVG Sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <symbol id="i-wheel" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="2.2"/>
+      <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="32" cy="32" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="32" y1="6" x2="32" y2="25"/><line x1="32" y1="39" x2="32" y2="58"/>
+        <line x1="6" y1="32" x2="25" y2="32"/><line x1="39" y1="32" x2="58" y2="32"/>
+        <line x1="13.6" y1="13.6" x2="27.5" y2="27.5"/><line x1="36.5" y1="36.5" x2="50.4" y2="50.4"/>
+        <line x1="50.4" y1="13.6" x2="36.5" y2="27.5"/><line x1="27.5" y1="36.5" x2="13.6" y2="50.4"/>
+      </g>
+    </symbol>
+    <symbol id="i-lotus" viewBox="0 0 120 70">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M60 10 C48 24 44 38 60 52 C76 38 72 24 60 10Z"/>
+        <path d="M60 52 C40 46 30 30 26 20 C46 20 56 34 60 52Z"/>
+        <path d="M60 52 C80 46 90 30 94 20 C74 20 64 34 60 52Z"/>
+        <path d="M60 52 C32 54 16 42 8 34 C30 28 48 38 60 52Z"/>
+        <path d="M60 52 C88 54 104 42 112 34 C90 28 72 38 60 52Z"/>
+        <path d="M30 56 Q60 68 90 56"/>
+      </g>
+    </symbol>
+    <symbol id="i-mandala" viewBox="0 0 600 600">
+      <g fill="none" stroke="currentColor">
+        <circle cx="300" cy="300" r="290" stroke-width="0.8" opacity="0.45"/>
+        <circle cx="300" cy="300" r="272" stroke-width="1.5" stroke-dasharray="2 7" opacity="0.5"/>
+        <circle cx="300" cy="300" r="242" stroke-width="1" opacity="0.4"/>
+        <circle cx="300" cy="300" r="214" stroke-width="0.7" stroke-dasharray="10 6" opacity="0.45"/>
+        <circle cx="300" cy="300" r="176" stroke-width="1.2" opacity="0.4"/>
+        <g id="petals-ring"></g>
+      </g>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h14v16H5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 4v16M12 8h4M12 12h4" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lotus-sm" viewBox="0 0 24 24"><path d="M12 3c-3 3.5-3 7 0 10 3-3 3-6.5 0-10zM12 13C7 12 4 8 3 6c4 0 7 3 9 7zm0 0c5-1 8-5 9-7-4 0-7 3-9 7zM2 14c5 5 15 5 20 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<div class="ambient-bg" aria-hidden="true">
+  <div class="aura aura-a"></div>
+  <div class="aura aura-b"></div>
+  <div class="giant-swastika">卍</div>
+</div>
+<canvas id="dust-canvas" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <div class="brand" data-nav="home" title="返回禅境首页">
+    <div class="brand-seal">卍</div>
+    <div class="brand-text">
+      <div class="brand-title">卍境 · 电子佛藏</div>
+      <div class="brand-sub">CBETA 禪境藏經</div>
+    </div>
+  </div>
+  <nav class="main-nav" id="main-nav">
+    <button class="nav-item active" data-nav="home"><svg class="ico"><use href="#i-lotus-sm"/></svg><span>禅境</span></button>
+    <button class="nav-item" data-nav="search"><svg class="ico"><use href="#i-search"/></svg><span>检索</span></button>
+    <button class="nav-item" data-nav="library"><svg class="ico"><use href="#i-layers"/></svg><span>书库</span></button>
+    <button class="nav-item" data-nav="reader" id="nav-reader-btn"><svg class="ico"><use href="#i-book"/></svg><span>阅读</span></button>
+    <button class="nav-item" data-nav="bookmarks"><svg class="ico"><use href="#i-bookmark"/></svg><span>法宝</span></button>
+  </nav>
+  <div class="top-actions">
+    <button id="net-pill" class="conc-pill" title="当前监听端口与局域网状态，点击查看网络与端口设置">端口 18680</button>
+    <button id="btn-open-browser" class="text-btn" title="在服务器本机的默认浏览器中打开界面">本地浏览器</button>
+    <button id="conc-pill" class="conc-pill" title="查看实时查询并发与服务状态">
+      <span class="pulse-dot"></span><span>并发 <b id="pill-conc">4</b> · 活跃 <b id="pill-active">0</b></span>
+    </button>
+    <button id="btn-sound" class="icon-btn" title="开启/关闭磬声（木鱼与梵钟音效）">磬</button>
+    <button id="btn-lang" class="text-btn" title="切换经文显示语言（原始数据始终保留繁体）">简体</button>
+    <button id="btn-theme" class="icon-btn" title="切换墨夜 / 宣纸界面">墨</button>
+    <button id="btn-open-settings" class="db-btn">
+      <span id="db-status-dot" class="status-dot"></span>
+      <svg class="ico"><use href="#i-gear"/></svg><span>数据库与设置</span>
+    </button>
+  </div>
+</header>
+
+<div id="db-banner" class="db-banner hidden">
+  <span class="banner-mark">卍</span>
+  <span>当前尚未连接佛经数据库。您可以在本地选择已构建的 <code>.db</code> 文件，或从 <code>F:\佛经</code> 自动发现数据库。</span>
+  <button class="btn btn-gold btn-sm" onclick="openSettings('db')">选择数据库文件</button>
+</div>
+
+<main id="app-main">
+  <!-- ============ HOME / ZEN OVERVIEW ============ -->
+  <section id="view-home" class="view active">
+    <div class="hero" id="hero-section">
+      <svg class="hero-mandala" viewBox="0 0 600 600" aria-hidden="true" id="hero-mandala-svg"></svg>
+      <div class="hero-inner">
+        <div class="hero-emblem-wrap">
+          <div class="mandala-ring ring-outer"></div>
+          <div class="mandala-ring ring-mid"></div>
+          <div class="hero-swastika">卍</div>
+          <div class="hero-dharma-wheel"><svg viewBox="0 0 64 64"><use href="#i-wheel"/></svg></div>
+        </div>
+        <div class="hero-kicker">卍 一花一世界 · 一叶一菩提 卍</div>
+        <h1 class="hero-title">般若藏 · 禅境</h1>
+        <div class="hero-subtitle">CBETA 汉文佛典全文数据库 · 部类井然 · 毫秒寻章</div>
+        <div class="hero-search" id="hero-search-box">
+          <div class="hero-search-scope">
+            <button class="hscope active" data-hscope="text">全文</button>
+            <button class="hscope" data-hscope="title">经名 / 作者</button>
+          </div>
+          <input id="hero-search-input" type="text" placeholder="输入经文、佛名、术语或经号（一字即可极速检索）…" autocomplete="off">
+          <button class="btn btn-gold hero-search-btn" id="hero-search-btn">
+            <svg class="ico"><use href="#i-search"/></svg> 入法检索
+          </button>
+        </div>
+        <div class="hero-suggest" id="hero-suggest">
+          <span class="suggest-label">灵感拈词</span>
+          <button data-q="色即是空">色即是空</button>
+          <button data-q="如是我闻">如是我闻</button>
+          <button data-q="菩提本无树">菩提本无树</button>
+          <button data-q="一切有为法">一切有为法</button>
+          <button data-q="般若">般若</button>
+          <button data-q="佛">佛（单字）</button>
+        </div>
+        <div class="hero-lotus"><svg viewBox="0 0 120 70"><use href="#i-lotus"/></svg></div>
+      </div>
+    </div>
+
+    <div class="container home-stats-wrap">
+      <div class="stats-ribbon" id="home-stats-ribbon">
+        <div class="stat-item"><div class="stat-num" data-key="canons">—</div><div class="stat-label">种藏经</div></div>
+        <div class="stat-item"><div class="stat-num" data-key="works">—</div><div class="stat-label">部佛典</div></div>
+        <div class="stat-item"><div class="stat-num" data-key="documents">—</div><div class="stat-label">册文献</div></div>
+        <div class="stat-item"><div class="stat-num" data-key="juans">—</div><div class="stat-label">卷次</div></div>
+        <div class="stat-item"><div class="stat-num" data-key="passages">—</div><div class="stat-label">段落</div></div>
+        <div class="stat-item"><div class="stat-num" data-key="chars">—</div><div class="stat-label">文本字符</div></div>
+      </div>
+
+      <div class="home-grid-top">
+        <div class="zen-card quote-card">
+          <div class="card-ornament">卍</div>
+          <div class="card-head">
+            <div>
+              <div class="eyebrow">禅 机 一 则</div>
+              <h2 class="card-title">拈花抽签 · 随缘法句</h2>
+            </div>
+            <div class="quote-actions">
+              <button id="btn-random-quote" class="btn btn-outline btn-sm">再拈一偈</button>
+              <button id="btn-quote-read" class="btn btn-gold btn-sm">入经阅读</button>
+            </div>
+          </div>
+          <div class="quote-body" id="home-quote-body">
+            <div class="quote-text">一切有为法，如梦幻泡影，如露亦如电，应作如是观。</div>
+            <div class="quote-source">《金刚般若波罗蜜经》</div>
+          </div>
+          <div class="quote-foot" id="home-quote-ref">T08n0235 · 点击「入经阅读」直达原书行首</div>
+        </div>
+
+        <div class="zen-card canon-chart-card">
+          <div class="card-head">
+            <div>
+              <div class="eyebrow">藏 经 分 布</div>
+              <h2 class="card-title">诸藏典籍构成</h2>
+            </div>
+            <span class="muted small">点击柱条进入对应藏经</span>
+          </div>
+          <div id="home-canon-chart" class="canon-chart"></div>
+        </div>
+      </div>
+
+      <div class="home-grid-bottom">
+        <div class="zen-card">
+          <div class="card-head">
+            <div><div class="eyebrow">部 类 渊 府</div><h2 class="card-title">佛典部类精选</h2></div>
+            <button class="btn btn-ghost btn-sm" onclick="switchLibraryTab('bulei');nav('library')">完整部类树 →</button>
+          </div>
+          <div id="home-category-bars" class="cat-bars"></div>
+        </div>
+        <div class="zen-card">
+          <div class="card-head">
+            <div><div class="eyebrow">历 代 传 译</div><h2 class="card-title">成书与译出年代长河</h2></div>
+            <span class="muted small">按百年聚合</span>
+          </div>
+          <div id="home-timeline" class="timeline-chart"></div>
+          <div class="divider-gold"></div>
+          <div class="subhead-row"><span>代表译师与作者（按参与佛典数）</span></div>
+          <div id="home-authors" class="author-cloud"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEARCH WORKSPACE ============ -->
+  <section id="view-search" class="view workspace-view">
+    <div class="workspace">
+      <aside class="side-panel filter-panel" id="search-filter-panel">
+        <div class="panel-title-row"><h3>检索范围 · 边界</h3><button class="link-btn" id="btn-reset-filters">重置</button></div>
+
+        <div class="filter-group">
+          <label>检索模式</label>
+          <div class="segmented" id="search-mode-seg">
+            <button class="active" data-mode="phrase" title="完整连续字句精确匹配">精确短语</button>
+            <button data-mode="and" title="空格分隔的多个词都出现">多词全含</button>
+            <button data-mode="or" title="空格分隔的多个词任一出现">任一出现</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label>藏经筛选（可多选）</label>
+          <div id="filter-canons" class="canon-chip-grid"></div>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-category">CBETA 部类</label>
+          <select id="filter-category" class="input"><option value="">全部部类</option></select>
+        </div>
+
+        <div class="filter-group">
+          <label>朝代筛选（常用）</label>
+          <div id="filter-dynasties" class="dynasty-chips">
+            <button data-dyn="">全部</button><button data-dyn="唐">唐</button><button data-dyn="宋">宋</button><button data-dyn="明">明</button><button data-dyn="元">元</button><button data-dyn="梁">梁</button><button data-dyn="隋">隋</button><button data-dyn="东晋">东晋</button><button data-dyn="清">清</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label>成书年代区间（公元）</label>
+          <div class="two-col-input">
+            <input id="filter-year-from" class="input" type="number" placeholder="起，如 500">
+            <input id="filter-year-to" class="input" type="number" placeholder="止，如 900">
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label>限定经号 / 单篇检索</label>
+          <div class="mini-row"><input id="filter-work" class="input" placeholder="如 T0235"><button id="btn-pick-cur-doc" class="btn btn-outline btn-xs" title="限定当前正在阅读的文献">当前经</button></div>
+          <input id="filter-doc" class="input" type="hidden">
+        </div>
+
+        <div class="filter-checks">
+          <label class="check-line"><input type="checkbox" id="filter-body-only" checked> 仅正文（排除卷题与重复卷次题签）</label>
+          <label class="check-line"><input type="checkbox" id="filter-s2t" checked> 简繁通搜（简体词自动转繁体检索）</label>
+        </div>
+        <div class="index-note">
+          <div class="index-note-title">卍 底层索引科技</div>
+          <p>基于 FTS5 三字符分词（Trigram）结合空格分字编码，实现 <b>单字、双字、长句</b> 全索引精确短语检索；游标式主键分页避免深翻页退化。</p>
+        </div>
+      </aside>
+
+      <div class="search-main">
+        <div class="search-console zen-card">
+          <div class="search-tabs-row">
+            <div class="segmented" id="search-scope-seg">
+              <button class="active" data-scope="text">全文检索</button>
+              <button data-scope="title">经名 / 作者 / 经号</button>
+            </div>
+            <div class="canonical-jump">
+              <input id="locate-input" class="input" placeholder="行首直达：如 T08n0251_p0848c06 或 T0251">
+              <button id="btn-locate" class="btn btn-outline btn-sm">行首定位</button>
+            </div>
+          </div>
+          <div class="search-input-wrap">
+            <svg class="search-leading-ico"><use href="#i-search"/></svg>
+            <input id="search-input" type="text" placeholder="探寻法义… 例如：色即是空 / 般若 / 如是我闻" autocomplete="off">
+            <button id="btn-clear-search" class="clear-input" title="清空">×</button>
+            <button id="btn-run-search" class="btn btn-gold btn-lg">检索 <span class="kbd">↵</span></button>
+          </div>
+          <div class="search-foot-row">
+            <div id="search-quick-words" class="quick-words">
+              <span>热门：</span><button data-q="无罣碍">无罣碍</button><button data-q="一心不乱">一心不乱</button><button data-q="六波罗蜜">六波罗蜜</button><button data-q="法性">法性</button>
+            </div>
+            <button id="btn-export-csv" class="link-btn" title="导出当前检索前 5000 条为 CSV（Excel 兼容）">↓ 导出结果 CSV</button>
+          </div>
+        </div>
+
+        <div class="search-statusbar">
+          <div id="search-summary">输入关键词或点击上方「拈词」开始检索</div>
+          <div class="view-tools">
+            <label class="inline-check"><input type="checkbox" id="chk-compact"> 紧凑卡片</label>
+          </div>
+        </div>
+
+        <div id="search-results" class="result-list"></div>
+        <div id="search-pager" class="pager hidden">
+          <button id="btn-search-prev" class="btn btn-outline">← 上一页</button>
+          <span id="search-page-info" class="pager-info">第 1 页</span>
+          <button id="btn-search-next" class="btn btn-gold">下一页 →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIBRARY BROWSER ============ -->
+  <section id="view-library" class="view workspace-view">
+    <div class="container">
+      <div class="section-banner">
+        <div>
+          <div class="eyebrow">大 藏 经 阁</div>
+          <h1 class="section-title">佛典书库 · 分门别类</h1>
+          <p class="muted">按藏经册次、CBETA 二十三部类树、权威经录部类标签多维浏览，亦支持经号精准直达。</p>
+        </div>
+        <div class="lib-tabs segmented" id="lib-tabs">
+          <button class="active" data-libtab="canon">藏经与册</button>
+          <button data-libtab="bulei">CBETA 部类树</button>
+          <button data-libtab="category">部类标签</button>
+          <button data-libtab="jump">经号直达</button>
+        </div>
+      </div>
+
+      <div id="lib-pane-canon" class="lib-pane">
+        <div class="canon-select-grid" id="lib-canon-cards"></div>
+        <div class="volume-bar-wrap zen-card">
+          <div class="volume-bar" id="lib-volume-pills"><span class="muted">请选择上方藏经以展开册次…</span></div>
+          <div class="lib-doc-filter">
+            <input id="lib-doc-q" class="input" placeholder="在当前范围内按经名、作者、经号过滤…">
+            <select id="lib-dynasty-filter" class="input"><option value="">全部朝代</option><option>唐</option><option>宋</option><option>明</option><option>元</option><option>梁</option><option>隋</option><option>东晋</option><option>后秦</option><option>姚秦</option><option>清</option></select>
+            <button id="btn-lib-filter" class="btn btn-gold btn-sm">筛选</button>
+          </div>
+        </div>
+        <div id="lib-doc-summary" class="list-summary"></div>
+        <div id="lib-doc-list" class="doc-card-grid"></div>
+        <div id="lib-pager" class="pager hidden">
+          <button class="btn btn-outline" id="btn-lib-prev">← 上一页</button>
+          <span id="lib-page-info" class="pager-info"></span>
+          <button class="btn btn-gold" id="btn-lib-next">下一页 →</button>
+        </div>
+      </div>
+
+      <div id="lib-pane-bulei" class="lib-pane hidden">
+        <div class="bulei-layout">
+          <div class="zen-card bulei-tree-card">
+            <div class="card-head compact"><h3 class="card-title-sm">CBETA 二十三部类目录</h3><span class="muted small">官方分类</span></div>
+            <div id="bulei-tree" class="bulei-tree"></div>
+          </div>
+          <div class="bulei-doc-side">
+            <div class="zen-card">
+              <div id="bulei-breadcrumb" class="breadcrumb">请选择左侧部类节点</div>
+            </div>
+            <div id="bulei-doc-summary" class="list-summary"></div>
+            <div id="bulei-doc-list" class="doc-card-grid"></div>
+            <div id="bulei-pager" class="pager hidden">
+              <button class="btn btn-outline" id="btn-bulei-prev">← 上一页</button>
+              <span id="bulei-page-info" class="pager-info"></span>
+              <button class="btn btn-gold" id="btn-bulei-next">下一页 →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="lib-pane-category" class="lib-pane hidden">
+        <div id="lib-cat-cards" class="category-card-grid"></div>
+        <div id="lib-cat-docs-summary" class="list-summary"></div>
+        <div id="lib-cat-doc-list" class="doc-card-grid"></div>
+        <div id="lib-cat-pager" class="pager hidden">
+          <button class="btn btn-outline" id="btn-cat-prev">← 上一页</button>
+          <span id="lib-cat-page-info" class="pager-info"></span>
+          <button class="btn btn-gold" id="btn-cat-next">下一页 →</button>
+        </div>
+      </div>
+
+      <div id="lib-pane-jump" class="lib-pane hidden">
+        <div class="zen-card jump-card">
+          <h2 class="card-title">经号 / 卷册号 / 行首号 · 一秒入藏</h2>
+          <p class="muted">兼容 CBETA 标准引用格式，无需先进入目录。</p>
+          <div class="jump-big-input">
+            <input id="lib-jump-input" class="input input-xl" placeholder="例如：T0251 或 T08n0251 或 T08n0251_p0848c06 或 T0235">
+            <button id="btn-lib-jump" class="btn btn-gold btn-lg">直达原典</button>
+          </div>
+          <div class="jump-examples">
+            <span>试试：</span>
+            <button data-ref="T0251">T0251 心经</button>
+            <button data-ref="T0235">T0235 金刚经</button>
+            <button data-ref="T0262">T0262 法华经</button>
+            <button data-ref="T08n0251_p0848c06">T08n0251_p0848c06（心经行首）</button>
+            <button data-ref="T0279">T0279 华严经</button>
+            <button data-ref="JB271">JB271 阅藏知津</button>
+          </div>
+        </div>
+        <h3 class="sub-title-line">常诵经典 · 入门便览</h3>
+        <div id="famous-sutras" class="doc-card-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ READER ============ -->
+  <section id="view-reader" class="view reader-view">
+    <aside id="reader-left" class="reader-left">
+      <div class="reader-left-head">
+        <div class="rl-title" id="rl-short-title">经卷导航</div>
+        <button class="icon-btn sm" onclick="toggleReaderPanel('left')" title="收起左栏">⇤</button>
+      </div>
+      <div class="segmented reader-ltabs">
+        <button class="active" data-rtab="juan">卷次</button>
+        <button data-rtab="outline">章节</button>
+        <button data-rtab="parts">分册</button>
+      </div>
+      <div class="rl-filter"><input id="reader-nav-filter" class="input" placeholder="过滤卷号或章节…"></div>
+      <div id="reader-juans" class="rl-list"></div>
+      <div id="reader-outlines" class="rl-list hidden"></div>
+      <div id="reader-parts" class="rl-list hidden"></div>
+    </aside>
+
+    <div class="reader-center">
+      <div class="reader-toolbar">
+        <div class="rt-left">
+          <button class="icon-btn sm" id="btn-expand-left" onclick="toggleReaderPanel('left')" title="展开/收起导航栏">☰</button>
+          <button id="btn-prev-part" class="btn btn-ghost btn-xs" title="同经上一册">上一册</button>
+          <button id="btn-next-part" class="btn btn-ghost btn-xs" title="同经下一册">下一册</button>
+        </div>
+        <div class="rt-center">
+          <button id="btn-prev-juan" class="btn btn-outline btn-xs">← 上卷</button>
+          <select id="reader-juan-select" class="input juan-select"></select>
+          <button id="btn-next-juan" class="btn btn-outline btn-xs">下卷 →</button>
+        </div>
+        <div class="rt-right">
+          <button class="icon-btn sm" id="btn-reader-meta" title="典籍完整著录信息">著录</button>
+          <button class="icon-btn sm" id="btn-bookmark-current" title="收藏当前阅读位置">☆</button>
+          <a id="btn-export-txt" class="btn btn-outline btn-xs" href="#" title="下载当前文献纯文本（含行首）">导出TXT</a>
+          <button class="icon-btn sm" id="btn-expand-notes" onclick="toggleReaderPanel('notes')" title="展开/收起校注栏">注</button>
+        </div>
+      </div>
+      <div class="reader-settings-strip">
+        <div class="rss-group">
+          <button id="btn-vertical" class="chip-btn" title="切换传统直排（竖排从右至左）与横排">直排</button>
+          <button id="btn-toggle-lineref" class="chip-btn" title="显示/隐藏原书页行首编号（默认隐藏，纯净经文阅读）">行首号</button>
+          <button id="btn-toggle-notes" class="chip-btn active" title="显示/隐藏校注角标与校注栏">校注</button>
+          <button id="btn-toggle-inline" class="chip-btn active" title="展开或折叠原书夹注">夹注</button>
+          <button id="btn-reader-continuous" class="chip-btn" title="滚动到底自动加载后续段落">连读</button>
+        </div>
+        <div class="rss-group">
+          <span class="rss-label">字号</span><button class="chip-btn" id="btn-font-dec">A−</button><button class="chip-btn" id="btn-font-inc">A+</button>
+          <span class="rss-label">纸色</span>
+          <button class="paper-dot ink active" data-ptheme="ink" title="墨夜"></button>
+          <button class="paper-dot paper" data-ptheme="paper" title="宣纸"></button>
+          <button class="paper-dot jade" data-ptheme="jade" title="青灯"></button>
+        </div>
+      </div>
+      <div class="reader-progress-track"><div id="reader-progress-fill"></div></div>
+
+      <div class="scroll-outer" id="reader-scroll">
+        <div class="scroll-frame" id="reader-frame">
+          <div class="scroll-corner tl">❖</div><div class="scroll-corner tr">❖</div>
+          <div class="scroll-corner bl">❖</div><div class="scroll-corner br">❖</div>
+          <div class="scroll-banner-top"><span>卍</span><i></i><span> CBETA 电子佛典 </span><i></i><span>卍</span></div>
+          <div id="reader-header-info" class="reader-header-info"></div>
+          <div id="passage-list" class="passage-list"></div>
+          <div id="reader-sentinel" class="reader-sentinel"></div>
+          <div class="reader-bottom-pager">
+            <button id="btn-reader-prev-page" class="btn btn-outline">← 上一页</button>
+            <span id="reader-page-pos" class="pager-info"></span>
+            <button id="btn-reader-next-page" class="btn btn-gold">下一页 →</button>
+          </div>
+          <div class="scroll-banner-bottom"><span>闻 · 思 · 修</span></div>
+        </div>
+      </div>
+    </div>
+
+    <aside id="reader-notes" class="reader-notes hidden">
+      <div class="reader-notes-head">
+        <div>
+          <div class="rl-title">校注与对校</div>
+          <div class="muted small">点击文中角标可定位此处</div>
+        </div>
+        <button class="icon-btn sm" onclick="toggleReaderPanel('notes')">×</button>
+      </div>
+      <div class="note-filter-bar" id="note-filter-bar">
+        <button class="active" data-nf="all">全部</button>
+        <button data-nf="orig">原书校注</button>
+        <button data-nf="mod">CBETA校注</button>
+        <button data-nf="app">异文对校</button>
+      </div>
+      <div id="notes-list-body" class="notes-list-body"></div>
+    </aside>
+  </section>
+
+  <!-- ============ BOOKMARKS / HISTORY ============ -->
+  <section id="view-bookmarks" class="view workspace-view">
+    <div class="container">
+      <div class="section-banner">
+        <div>
+          <div class="eyebrow">行 囊 法 宝</div>
+          <h1 class="section-title">书签 · 阅读足迹 · 检索历史</h1>
+          <p class="muted">所有书签、笔记与历史记录保存在本地浏览器存储中，您的阅读隐私不外传。</p>
+        </div>
+        <div class="segmented" id="bm-tabs">
+          <button class="active" data-bmtab="marks">阅读书签</button>
+          <button data-bmtab="history">阅读历史</button>
+          <button data-bmtab="searches">检索历史</button>
+        </div>
+      </div>
+      <div class="bm-toolbar">
+        <button id="btn-export-bm" class="btn btn-outline btn-sm">导出书签 JSON</button>
+        <button id="btn-clear-bm" class="btn btn-ghost btn-sm">清空当前分类</button>
+      </div>
+      <div id="bm-list" class="bm-list"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ SETTINGS / DATABASE / CONCURRENCY / BUILD MODAL ============ -->
+<div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div class="modal settings-modal">
+    <div class="modal-head">
+      <div class="modal-title-wrap">
+        <div class="modal-seal">卍</div>
+        <div>
+          <h2>数据库 · 并发性能 · 服务控制台</h2>
+          <div class="muted small">图形化配置后端服务，设置自动保存至服务端 config.json</div>
+        </div>
+      </div>
+      <button class="icon-btn" onclick="closeSettings()" title="关闭">×</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="settings-tabs segmented" id="settings-tabs">
+        <button class="active" data-stab="db">数据库文件</button>
+        <button data-stab="net">网络与端口</button>
+        <button data-stab="conc">并发与性能</button>
+        <button data-stab="build">全量重建数据库</button>
+        <button data-stab="about">关于与快捷键</button>
+      </div>
+
+      <div id="settings-lan-banner" class="db-banner hidden" style="border-radius:10px;margin-bottom:14px;position:static">
+        <span>卍 您正通过局域网访问：检索、阅读与导出全部开放；切换数据库、修改端口或关闭服务仅限服务器本机操作。</span>
+      </div>
+
+      <div id="spane-net" class="spane hidden">
+        <div class="settings-card">
+          <div class="sc-head"><h3>监听地址与端口设置</h3><button id="btn-apply-listen" class="btn btn-gold btn-sm">保存并应用监听</button></div>
+          <div class="form-row">
+            <label class="form-label">监听 IP 地址（0.0.0.0 表示本机与局域网内其他电脑都可访问）</label>
+            <div class="input-action-row">
+              <input id="cfg-host" class="input" value="0.0.0.0" placeholder="0.0.0.0">
+              <button class="btn btn-outline btn-sm" data-hostpreset="0.0.0.0">局域网共享 0.0.0.0</button>
+              <button class="btn btn-outline btn-sm" data-hostpreset="127.0.0.1">仅本机 127.0.0.1</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label class="form-label">监听端口（1–65535，修改后无需退出进程）</label>
+            <div class="input-action-row">
+              <input id="cfg-port" type="number" class="input narrow" min="1" max="65535" value="18680">
+              <span class="hint-inline">当前访问地址：<a id="net-local-link" href="#" target="_blank" style="color:var(--gold);text-decoration:underline">—</a></span>
+            </div>
+          </div>
+          <p class="hint-text">切换采用“先绑定新端口成功、再平滑关闭旧端口”的安全方式：如果新端口被占用，当前服务不受影响。若局域网电脑打不开，请在 Windows 防火墙弹窗中允许本程序在“专用网络”通信。</p>
+        </div>
+
+        <div class="settings-card">
+          <div class="sc-head"><h3>局域网访问地址（分享同一局域网内的其他电脑/手机）</h3></div>
+          <div id="net-lan-list" class="db-detail-box">—</div>
+        </div>
+
+        <div class="settings-card">
+          <div class="sc-head"><h3>在服务器本机打开浏览器</h3></div>
+          <div class="input-action-row">
+            <button id="btn-open-default-browser" class="btn btn-gold">打开系统默认浏览器</button>
+            <button id="btn-open-app-window" class="btn btn-outline">打开独立应用窗口</button>
+            <button id="btn-open-new-tab" class="btn btn-outline">当前浏览器新标签页打开</button>
+          </div>
+          <p class="hint-text">局域网访客点击上方「新标签页打开」可直接在自己电脑浏览器里阅读；前两个按钮会在服务器那台电脑上弹出窗口。</p>
+        </div>
+      </div>
+
+      <div id="spane-db" class="spane">
+        <div class="settings-card">
+          <div class="sc-head"><h3>当前已加载数据库</h3><span id="settings-db-state" class="badge">—</span></div>
+          <div id="settings-db-detail" class="db-detail-box">加载状态中…</div>
+        </div>
+
+        <div class="settings-card">
+          <div class="sc-head"><h3>选择本地 SQLite 数据库文件</h3></div>
+          <div class="form-row">
+            <label class="form-label">数据库路径</label>
+            <div class="input-action-row">
+              <input id="cfg-db-path" class="input" placeholder="例如 F:\佛经\cbeta-zen.db">
+              <button id="btn-pick-db" class="btn btn-outline">浏览本地文件…</button>
+              <button id="btn-load-db" class="btn btn-gold">载入数据库</button>
+            </div>
+          </div>
+          <label class="check-line small-gap"><input type="checkbox" id="chk-pick-autoload" checked> 点击「浏览本地文件」选定后立即载入数据库</label>
+
+          <div class="form-row">
+            <label class="form-label">自动发现的候选库</label>
+            <div class="input-action-row">
+              <select id="discover-select" class="input"><option value="">点击右侧扫描 F:\佛经 与程序目录…</option></select>
+              <button id="btn-discover-db" class="btn btn-outline">扫描候选</button>
+            </div>
+          </div>
+          <p class="hint-text">提示：后端以 <code>mode=ro</code>（只读）和 <code>query_only(1)</code> 打开数据库，不会修改您的数据文件；支持热切换，切换时不会中断现有页面。</p>
+        </div>
+      </div>
+
+      <div id="spane-conc" class="spane hidden">
+        <div class="settings-card">
+          <div class="sc-head"><h3>并发与 SQLite 连接调优</h3><button id="btn-save-conc" class="btn btn-gold btn-sm">应用并保存设置</button></div>
+
+          <div class="slider-setting">
+            <div class="slider-head"><label for="cfg-query-conc">查询并发数（同时执行的检索/读取任务上限）</label><b id="val-query-conc">4</b></div>
+            <input type="range" id="cfg-query-conc" min="1" max="32" value="4">
+            <div class="slider-desc">控制后端请求信号量。当前机器 2 个逻辑核心，推荐 2–6；数值过低排队久，过高会增加 CPU 争抢。</div>
+          </div>
+
+          <div class="slider-setting">
+            <div class="slider-head"><label for="cfg-max-open">SQLite 连接池大小（Max Open Connections）</label><b id="val-max-open">12</b></div>
+            <input type="range" id="cfg-max-open" min="1" max="64" value="12">
+            <div class="slider-desc">只读连接池上限，即时生效无需重开数据库。</div>
+          </div>
+
+          <div class="slider-setting">
+            <div class="slider-head"><label for="cfg-cache-mb">单连接页缓存（MB）</label><b id="val-cache-mb">64</b></div>
+            <input type="range" id="cfg-cache-mb" min="16" max="512" step="16" value="64">
+            <div class="slider-desc">修改后将自动平滑重开只读连接池以应用新缓存（约几十毫秒）。6GB 内存机器推荐 32–128 MB。</div>
+          </div>
+
+          <div class="form-row">
+            <label class="form-label">单次查询超时（秒）</label>
+            <input type="number" id="cfg-timeout" class="input narrow" min="3" max="180" value="35">
+          </div>
+        </div>
+
+        <div class="settings-card">
+          <div class="sc-head"><h3>实时运行指标</h3><button id="btn-refresh-status" class="btn btn-outline btn-xs">立即刷新</button></div>
+          <div id="runtime-stats-grid" class="runtime-stats-grid"></div>
+        </div>
+
+        <div class="settings-card danger-zone">
+          <div class="sc-head"><h3>服务生命周期</h3></div>
+          <div class="input-action-row" style="justify-content:space-between">
+            <span class="muted small">桌面模式下关闭应用窗口后，服务将在心跳停止约 20 秒后自动退出。</span>
+            <button id="btn-shutdown-server" class="btn btn-danger btn-sm">安全关闭后端服务</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="spane-build" class="spane hidden">
+        <div class="settings-card">
+          <div class="sc-head"><h3>从 xml-p5 源码重新构建 SQLite 数据库</h3></div>
+          <div class="form-row">
+            <label class="form-label">xml-p5 源码目录</label>
+            <div class="input-action-row">
+              <input id="bld-repo" class="input" placeholder="留空自动查找同目录/上级目录的 xml-p5">
+              <button id="btn-pick-repo" class="btn btn-outline">浏览目录…</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label class="form-label">元数据根目录</label>
+            <div class="input-action-row">
+              <input id="bld-meta" class="input" placeholder="留空自动查找含 Authority-Databases 的目录">
+              <span class="hint-inline">含 Authority-Databases 与 catalog-data</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <label class="form-label">输出 .db 文件路径</label>
+            <input id="bld-out" class="input" placeholder="留空默认更新当前数据库或输出到 exe 同目录 cbeta-zen.db">
+          </div>
+          <div class="form-row">
+            <label class="form-label">解析并发 Worker 数</label>
+            <input id="bld-workers" type="number" class="input narrow" min="1" max="8" value="3">
+          </div>
+          <div class="input-action-row">
+            <button id="btn-bld-start" class="btn btn-gold">开始全量构建</button>
+            <button id="btn-bld-cancel" class="btn btn-danger btn-sm">停止构建</button>
+            <button id="btn-bld-open" class="btn btn-outline" disabled>载入刚构建的库</button>
+            <span id="bld-state-label" class="muted small"></span>
+          </div>
+          <div class="progress-track"><div id="bld-progress-bar"></div></div>
+          <pre id="bld-log" class="build-log">暂无构建任务。全量 5039 个 XML 文件在当前机器约需 20–40 分钟，构建期间不影响阅读已有数据库。</pre>
+        </div>
+      </div>
+
+      <div id="spane-about" class="spane hidden">
+        <div class="settings-card">
+          <div class="sc-head"><h3>卍 卍境电子佛藏 · 数据来源与结构</h3></div>
+          <ul class="about-list">
+            <li><b>原始语料</b>：GitHub <code>cbeta-org/xml-p5</code>（TEI P5 XML），完整下载于 <code>F:\佛经\xml-p5</code>。</li>
+            <li><b>分类与经录</b>：官方 CBETA 二十三部类目录（bulei.txt）与 DILA Authority-Databases 权威经录（朝代、年代、译者规范号、原书部别）。</li>
+            <li><b>全文检索</b>：SQLite FTS5 Trigram 无内容索引（contentless），通过空格分字编码让单字与双字词同样走倒排索引。</li>
+            <li><b>精细著录</b>：保留卷次（cb:juan）、原书页栏行（pb/lb）、段落（p）、偈颂（lg/l）、纲目（head/mulu）、行内夹注、大正藏原书校注、CBETA 校注与版本异文对校（app/lem/rdg）。</li>
+            <li><b>版权说明</b>：CBETA 数据限非营利使用；未特别说明者采用 CC BY-NC-SA 4.0，印顺、吕澂、太虚、演培等著作集另有授权约定，请遵循 CBETA 原始版权宣告。</li>
+          </ul>
+        </div>
+        <div class="settings-card">
+          <div class="sc-head"><h3>键盘快捷键</h3></div>
+          <div class="kbd-grid">
+            <div><kbd>/</kbd> 聚焦全文检索框</div><div><kbd>Alt</kbd> + <kbd>1..5</kbd> 切换主导航</div>
+            <div><kbd>V</kbd> 阅读视图切换直排/横排</div><div><kbd>B</kbd> 收藏当前位置</div>
+            <div><kbd>Esc</kbd> 关闭弹窗/浮层</div><div><kbd>Enter</kbd> 在搜索框立即检索</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Document metadata modal -->
+<div id="detail-modal" class="modal-backdrop hidden">
+  <div class="modal detail-modal">
+    <div class="modal-head">
+      <h2 id="detail-modal-title">典籍著录</h2>
+      <button class="icon-btn" onclick="document.getElementById('detail-modal').classList.add('hidden')">×</button>
+    </div>
+    <div class="modal-body" id="detail-modal-body"></div>
+  </div>
+</div>
+
+<div id="note-popover" class="note-popover hidden"></div>
+<div id="search-history-pop" class="history-pop hidden"></div>
+<div id="bookmark-note-modal" class="modal-backdrop hidden">
+  <div class="modal small-modal">
+    <div class="modal-head"><h3>收藏当前经句</h3><button class="icon-btn" onclick="document.getElementById('bookmark-note-modal').classList.add('hidden')">×</button></div>
+    <div class="modal-body">
+      <div id="bm-preview-box" class="bm-preview-box"></div>
+      <textarea id="bm-note-input" class="input" rows="3" placeholder="写下您的读诵心得（可选）…"></textarea>
+      <div class="modal-foot-actions"><button class="btn btn-gold" id="btn-save-bookmark">保存书签</button></div>
+    </div>
+  </div>
+</div>
+
+<div id="toast-root" class="toast-root"></div>
+<div id="loading-overlay" class="loading-overlay hidden">
+  <div class="loader-inner">
+    <svg class="spin-wheel"><use href="#i-wheel"/></svg>
+    <div id="loading-text">覓法尋章中…</div>
+  </div>
+</div>
+<div id="server-closed-screen" class="server-closed hidden">
+  <div class="closed-seal">卍</div>
+  <h2>讲经已毕 · 圆满吉祥</h2>
+  <p>后端服务已安全关闭。如需再次使用，请双击 <code>F:\佛经\CBETA-Zen\CBETA-Zen.exe</code> 或同目录 <code>启动禅境佛经.bat</code>。</p>
+</div>
+
+<footer class="app-footer">CBETA 电子佛典 · 数据限非营利使用 · 原始 TEI P5 数据保留繁体 · 后端只读保护 | 快捷键：<b>/</b> 检索 · <b>V</b> 直排 · <b>B</b> 收藏</footer>
+<script src="/app.js"></script>
+</body>
+</html>

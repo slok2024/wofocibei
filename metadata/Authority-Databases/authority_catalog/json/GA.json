@@ -1,0 +1,1034 @@
+{
+    "GA0002": {
+        "authorityID": "CA0008098",
+        "vol": "GA001",
+        "type": "textbody",
+        "title": "洛陽伽藍記集證",
+        "juans": 6,
+        "cjk_chars": 44784,
+        "byline": "清 吳若準集證",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "吳若準",
+                "id": "A043730"
+            }
+        ]
+    },
+    "GA0003": {
+        "authorityID": "CA0008099",
+        "vol": "GA001",
+        "type": "textbody",
+        "title": "洛陽伽藍記鉤沈",
+        "juans": 5,
+        "cjk_chars": 35174,
+        "byline": "民國 唐晏鉤沈",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "唐晏",
+                "id": "A043731"
+            }
+        ]
+    },
+    "GA0004": {
+        "authorityID": "CA0008100",
+        "vol": "GA001",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "洛陽伽藍記合校本",
+        "juans": 8,
+        "cjk_chars": 60463,
+        "byline": "民國 張宗祥合校",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "張宗祥",
+                "id": "A043732"
+            }
+        ]
+    },
+    "GA0005": {
+        "authorityID": "CA0008101",
+        "vol": "GA002",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "南朝佛寺志",
+        "juans": 2,
+        "cjk_chars": 53211,
+        "byline": "清 孫文川撰　陳作霖編",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "孫文川",
+                "id": "A043745"
+            },
+            {
+                "name": "陳作霖",
+                "id": "A043747"
+            }
+        ]
+    },
+    "GA0008": {
+        "authorityID": "CA0008102",
+        "vol": "GA009",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "重修普陀山志",
+        "juans": 6,
+        "cjk_chars": 56765,
+        "byline": "明 周應賓撰",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "周應賓",
+                "id": "A006952"
+            }
+        ]
+    },
+    "GA0009": {
+        "authorityID": "CA0008103",
+        "vol": "GA010",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "普陀洛迦新志",
+        "juans": 12,
+        "cjk_chars": 210070,
+        "byline": "民國 王亨彥撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "王亨彥",
+                "id": "A008920"
+            }
+        ]
+    },
+    "GA0010": {
+        "authorityID": "CA0008104",
+        "vol": "GA011..GA012",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "明州阿育王山志",
+        "juans": 10,
+        "cjk_chars": 94733,
+        "byline": "明 郭子章撰",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "郭子章",
+                "id": "A007230"
+            }
+        ]
+    },
+    "GA0011": {
+        "authorityID": "CA0008105",
+        "vol": "GA012",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "明州阿育王山續志",
+        "juans": 6,
+        "cjk_chars": 46502,
+        "byline": "清 釋畹荃撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "釋畹荃",
+                "id": "A007237"
+            }
+        ]
+    },
+    "GA0012": {
+        "authorityID": "CA0008106",
+        "vol": "GA013..GA014",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "天童寺志",
+        "juans": 10,
+        "cjk_chars": 154377,
+        "byline": "清 聞性道．釋德介撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "聞性道",
+                "id": "A043751"
+            },
+            {
+                "name": "釋德介",
+                "id": "A012265"
+            }
+        ]
+    },
+    "GA0013": {
+        "authorityID": "CA0008107",
+        "vol": "GA015",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "七塔寺志",
+        "juans": 8,
+        "cjk_chars": 60605,
+        "en_words": 19,
+        "byline": "民國 陳寥士撰",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "陳寥士",
+                "id": "A043752"
+            }
+        ]
+    },
+    "GA0014": {
+        "authorityID": "CA0008108",
+        "vol": "GA015",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "明州岳林寺志",
+        "juans": 6,
+        "cjk_chars": 25281,
+        "byline": "清 戴明琮撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "戴明琮",
+                "id": "A043754"
+            }
+        ]
+    },
+    "GA0015": {
+        "authorityID": "CA0008109",
+        "vol": "GA016",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "大昭慶律寺志",
+        "juans": 10,
+        "cjk_chars": 65880,
+        "byline": "清 吳樹虛撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "吳樹虛",
+                "id": "A034583"
+            }
+        ]
+    },
+    "GA0017": {
+        "authorityID": "CA0008110",
+        "vol": "GA020",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "玉岑山慧因高麗華嚴教寺志",
+        "juans": 12,
+        "cjk_chars": 44494,
+        "byline": "明 李翥撰　清 丁丙補",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "李翥",
+                "id": "A003575"
+            },
+            {
+                "name": "丁丙",
+                "id": "A003576"
+            }
+        ]
+    },
+    "GA0018": {
+        "authorityID": "CA0008111",
+        "vol": "GA020",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鳳凰山聖果寺志",
+        "juans": 1,
+        "cjk_chars": 12665,
+        "byline": "清 釋超乾撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "釋超乾",
+                "id": "A019486"
+            }
+        ]
+    },
+    "GA0019": {
+        "authorityID": "CA0008112",
+        "vol": "GA021",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "武林理安寺志",
+        "juans": 8,
+        "cjk_chars": 100272,
+        "byline": "清 杭世駿撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "杭世駿",
+                "id": "A042675"
+            }
+        ]
+    },
+    "GA0020": {
+        "authorityID": "CA0008113",
+        "vol": "GA022",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "龍井見聞錄",
+        "juans": 12,
+        "cjk_chars": 70323,
+        "byline": "清 汪孟鋗撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "汪孟鋗",
+                "id": "A043764"
+            }
+        ]
+    },
+    "GA0021": {
+        "authorityID": "CA0008114",
+        "vol": "GA023",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "武林靈隱寺志",
+        "juans": 8,
+        "cjk_chars": 105156,
+        "byline": "清 孫治撰　徐增重編",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "孫治",
+                "id": "A043765"
+            },
+            {
+                "name": "徐增",
+                "id": "A011053"
+            }
+        ]
+    },
+    "GA0022": {
+        "authorityID": "CA0008115",
+        "vol": "GA024",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "增修雲林寺志",
+        "juans": 8,
+        "cjk_chars": 58881,
+        "byline": "清 厲鶚．張熷撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "厲鶚",
+                "id": "A010967"
+            },
+            {
+                "name": "張熷",
+                "id": "A043766"
+            }
+        ]
+    },
+    "GA0023": {
+        "authorityID": "CA0008116",
+        "vol": "GA025",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "雲林寺續志",
+        "juans": 8,
+        "cjk_chars": 89370,
+        "byline": "清 沈鑅彪撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "沈鑅彪",
+                "id": "A010969"
+            }
+        ]
+    },
+    "GA0024": {
+        "authorityID": "CA0008117",
+        "vol": "GA026",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "杭州上天竺講寺志",
+        "juans": 15,
+        "cjk_chars": 107915,
+        "byline": "明 釋廣賓撰",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "釋廣賓",
+                "id": "A010962"
+            }
+        ]
+    },
+    "GA0025": {
+        "authorityID": "CA0008118",
+        "vol": "GA027",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "雲居聖水寺志",
+        "juans": 7,
+        "cjk_chars": 61257,
+        "byline": "清 釋𧧌湛．釋明倫原輯　釋通淵．釋實懿重纂",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "釋𧧌湛",
+                "id": "A022321"
+            },
+            {
+                "name": "釋明倫",
+                "id": "A043045"
+            },
+            {
+                "name": "釋通淵",
+                "id": "A022322"
+            },
+            {
+                "name": "釋實懿",
+                "id": "A022323"
+            }
+        ]
+    },
+    "GA0028": {
+        "authorityID": "CA0008119",
+        "vol": "GA029",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "龍興祥符戒壇寺志",
+        "juans": 12,
+        "cjk_chars": 83522,
+        "byline": "清 張大昌撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "張大昌",
+                "id": "A043767"
+            }
+        ]
+    },
+    "GA0029": {
+        "authorityID": "CA0008120",
+        "vol": "GA030",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "西谿梵隱志",
+        "juans": 4,
+        "cjk_chars": 41775,
+        "byline": "清 吳本泰撰　釋智一編",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "吳本泰",
+                "id": "A042544"
+            },
+            {
+                "name": "釋智一",
+                "id": "A043768"
+            }
+        ]
+    },
+    "GA0030": {
+        "authorityID": "CA0008121",
+        "vol": "GA030",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "崇福寺志",
+        "juans": 4,
+        "cjk_chars": 16274,
+        "byline": "清 朱文藻撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "朱文藻",
+                "id": "A043769"
+            }
+        ]
+    },
+    "GA0031": {
+        "authorityID": "CA0008122",
+        "vol": "GA030",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "續崇福寺志",
+        "juans": 2,
+        "cjk_chars": 3785,
+        "byline": "清 章庭棫撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "章庭棫",
+                "id": "A043770"
+            }
+        ]
+    },
+    "GA0032": {
+        "authorityID": "CA0008123",
+        "vol": "GA031..GA032",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "徑山志",
+        "juans": 14,
+        "cjk_chars": 165766,
+        "byline": "明 宋奎光撰",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "宋奎光",
+                "id": "A020568"
+            }
+        ]
+    },
+    "GA0036": {
+        "authorityID": "CA0008124",
+        "vol": "GA035",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "破山興福寺志",
+        "juans": 5,
+        "cjk_chars": 14853,
+        "byline": "明 程嘉燧撰　蘇先繪圖",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "程嘉燧",
+                "id": "A043771"
+            },
+            {
+                "name": "蘇先",
+                "id": "A043772"
+            }
+        ]
+    },
+    "GA0037": {
+        "authorityID": "CA0008669",
+        "vol": "GA036..GA037",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "金山龍游禪寺志略",
+        "juans": 4,
+        "cjk_chars": 106108,
+        "byline": "清 釋行海撰",
+        "dynasty": "清",
+        "time_from": 1610,
+        "time_to": 1683,
+        "contributors": [
+            {
+                "name": "釋行海",
+                "id": "A014641"
+            }
+        ]
+    },
+    "GA0040": {
+        "authorityID": "CA0008671",
+        "vol": "GA040",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "平山堂圖志",
+        "juans": 10,
+        "cjk_chars": 66113,
+        "byline": "清 趙之璧撰",
+        "dynasty": "清",
+        "time_from": 1765,
+        "time_to": 1765,
+        "contributors": [
+            {
+                "name": "趙之璧",
+                "id": "A045586"
+            }
+        ]
+    },
+    "GA0042": {
+        "authorityID": "CA0008672",
+        "vol": "GA042",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鄧尉山聖恩寺志",
+        "juans": 18,
+        "cjk_chars": 94565,
+        "byline": "明 周永年撰",
+        "dynasty": "明",
+        "time_from": 1582,
+        "time_to": 1647,
+        "contributors": [
+            {
+                "name": "周永年",
+                "id": "A018586"
+            }
+        ]
+    },
+    "GA0043": {
+        "authorityID": "CA0008125",
+        "vol": "GA043",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "寒山寺志",
+        "juans": 3,
+        "cjk_chars": 45903,
+        "byline": "清 葉昌熾纂",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "葉昌熾",
+                "id": "A018138"
+            }
+        ]
+    },
+    "GA0044": {
+        "authorityID": "CA0008673",
+        "vol": "GA043",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鹿泉寺志",
+        "juans": 1,
+        "cjk_chars": 6839,
+        "byline": "明 許國誠．高一福撰",
+        "dynasty": "明",
+        "time_from": 1573,
+        "time_to": 1620,
+        "contributors": [
+            {
+                "name": "許國誠",
+                "id": "A045591"
+            },
+            {
+                "name": "高一福",
+                "id": "A045592"
+            }
+        ]
+    },
+    "GA0045": {
+        "authorityID": "CA0008674",
+        "vol": "GA043",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鶴林寺志（京口三山全志）",
+        "juans": 1,
+        "cjk_chars": 7036,
+        "en_words": 12,
+        "byline": "明 許國誠．高一福撰",
+        "dynasty": "明",
+        "time_from": 1573,
+        "time_to": 1620,
+        "contributors": [
+            {
+                "name": "許國誠",
+                "id": "A045591"
+            },
+            {
+                "name": "高一福",
+                "id": "A045592"
+            }
+        ]
+    },
+    "GA0046": {
+        "authorityID": "CA0008675",
+        "vol": "GA043",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鶴林寺志（釋明賢本）",
+        "juans": 1,
+        "cjk_chars": 27585,
+        "byline": "明 釋明賢撰",
+        "dynasty": "明",
+        "time_from": 1573,
+        "time_to": 1619,
+        "contributors": [
+            {
+                "name": "釋明賢",
+                "id": "A021782"
+            }
+        ]
+    },
+    "GA0047": {
+        "authorityID": "CA0008676",
+        "vol": "GA044",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "潭柘山岫雲寺志",
+        "juans": 2,
+        "cjk_chars": 30512,
+        "byline": "清 神穆德撰　釋義菴續撰",
+        "dynasty": "清",
+        "time_from": 1739,
+        "time_to": 1883,
+        "contributors": [
+            {
+                "name": "神穆德",
+                "id": "A045593"
+            },
+            {
+                "name": "釋義菴",
+                "id": "A004055"
+            }
+        ]
+    },
+    "GA0048": {
+        "authorityID": "CA0008677",
+        "vol": "GA044",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "弘慈廣濟寺新志",
+        "juans": 3,
+        "cjk_chars": 27505,
+        "byline": "清 釋湛祐撰　釋然叢輯",
+        "dynasty": "清",
+        "time_from": 1704,
+        "time_to": 1704,
+        "contributors": [
+            {
+                "name": "釋湛祐",
+                "id": "A016623"
+            },
+            {
+                "name": "釋然叢",
+                "id": "A045594"
+            }
+        ]
+    },
+    "GA0049": {
+        "authorityID": "CA0008126",
+        "vol": "GA045",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "峨眉山志",
+        "juans": 8,
+        "cjk_chars": 131006,
+        "byline": "清 蔣超撰　民國 釋印光重修",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "蔣超",
+                "id": "A008868"
+            },
+            {
+                "name": "釋印光",
+                "id": "A004777"
+            }
+        ]
+    },
+    "GA0055": {
+        "authorityID": "CA0008678",
+        "vol": "GA052",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "重刊洛陽伽藍記",
+        "juans": 5,
+        "cjk_chars": 64808,
+        "en_words": 1,
+        "byline": "民國 徐高阮撰",
+        "dynasty": "民國",
+        "time_from": 1940,
+        "time_to": 1940,
+        "contributors": [
+            {
+                "name": "徐高阮",
+                "id": "A045598"
+            }
+        ]
+    },
+    "GA0057": {
+        "authorityID": "CA0008679",
+        "vol": "GA053",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "江南梵剎志",
+        "juans": 6,
+        "cjk_chars": 62615,
+        "byline": "清 黃之雋等修",
+        "dynasty": "清",
+        "time_from": 1668,
+        "time_to": 1748,
+        "contributors": [
+            {
+                "name": "黃之雋",
+                "id": "A045599"
+            }
+        ]
+    },
+    "GA0059": {
+        "authorityID": "CA0008680",
+        "vol": "GA056",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "雲門山志",
+        "juans": 9,
+        "cjk_chars": 82605,
+        "en_words": 2,
+        "byline": "民國 岑學呂編",
+        "dynasty": "民國",
+        "time_from": 1882,
+        "time_to": 1963,
+        "contributors": [
+            {
+                "name": "岑學呂",
+                "id": "A006923"
+            }
+        ]
+    },
+    "GA0060": {
+        "authorityID": "CA0008681",
+        "vol": "GA056",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "大嶼山志",
+        "juans": 7,
+        "cjk_chars": 39976,
+        "byline": "民國 釋明慧編",
+        "dynasty": "民國",
+        "time_from": 1907,
+        "time_to": 1972,
+        "contributors": [
+            {
+                "name": "釋明慧",
+                "id": "A045600"
+            }
+        ]
+    },
+    "GA0062": {
+        "authorityID": "CA0008127",
+        "vol": "GA058",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "泉州開元寺志",
+        "juans": 1,
+        "cjk_chars": 25307,
+        "byline": "明 釋元賢撰",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "釋元賢",
+                "id": "A000135"
+            }
+        ]
+    },
+    "GA0063": {
+        "authorityID": "CA0008682",
+        "vol": "GA058",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "厦門南普陀寺志",
+        "juans": 7,
+        "cjk_chars": 42009,
+        "en_words": 55,
+        "byline": "民國 釋寄塵撰",
+        "dynasty": "民國",
+        "time_from": 1931,
+        "time_to": 1931,
+        "contributors": [
+            {
+                "name": "釋寄塵",
+                "id": "A024004"
+            }
+        ]
+    },
+    "GA0064": {
+        "authorityID": "CA0008683",
+        "vol": "GA059",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "天台勝跡錄",
+        "juans": 4,
+        "cjk_chars": 57324,
+        "byline": "明 潘瑊編",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "潘瑊",
+                "id": "A018215"
+            }
+        ]
+    },
+    "GA0065": {
+        "authorityID": "CA0008684",
+        "vol": "GA060",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "鴈山志",
+        "juans": 4,
+        "cjk_chars": 54659,
+        "byline": "明 朱諫撰　胡汝寧重編",
+        "dynasty": "明",
+        "time_from": 1601,
+        "time_to": 1601,
+        "contributors": [
+            {
+                "name": "朱諫",
+                "id": "A045601"
+            },
+            {
+                "name": "胡汝寧",
+                "id": "A045602"
+            }
+        ]
+    },
+    "GA0077": {
+        "authorityID": "CA0008128",
+        "vol": "GA072",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "九華山志",
+        "juans": 8,
+        "cjk_chars": 123404,
+        "byline": "民國 釋印光重修",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "釋印光",
+                "id": "A004777"
+            }
+        ]
+    },
+    "GA0081": {
+        "authorityID": "CA0008129",
+        "vol": "GA079",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "清涼山志",
+        "juans": 8,
+        "cjk_chars": 110014,
+        "byline": "民國 釋印光重修",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "釋印光",
+                "id": "A004777"
+            }
+        ]
+    },
+    "GA0084": {
+        "authorityID": "CA0008130",
+        "vol": "GA081..GA082",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "雞足山寺志",
+        "juans": 10,
+        "cjk_chars": 108584,
+        "byline": "明 錢邦纂　清 范承勳增修",
+        "dynasty": "明",
+        "time_from": 1368,
+        "time_to": 1644,
+        "contributors": [
+            {
+                "name": "錢邦",
+                "id": "A010589"
+            },
+            {
+                "name": "范承勳",
+                "id": "A010540"
+            }
+        ]
+    },
+    "GA0086": {
+        "authorityID": "CA0008131",
+        "vol": "GA084",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "黃檗山寺志",
+        "juans": 8,
+        "cjk_chars": 81615,
+        "byline": "清 性幽獨往等編訂續修",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "性幽獨往",
+                "id": "A003591"
+            }
+        ]
+    },
+    "GA0089": {
+        "authorityID": "CA0008132",
+        "vol": "GA088..GA090",
+        "type": "textbody",
+        "category": "新編部類",
+        "title": "天台山方外志",
+        "juans": 30,
+        "cjk_chars": 239764,
+        "byline": "清 釋傳燈編撰",
+        "dynasty": "清",
+        "time_from": 1644,
+        "time_to": 1911,
+        "contributors": [
+            {
+                "name": "釋傳燈",
+                "id": "A007274"
+            }
+        ]
+    },
+    "GAa001": {
+        "authorityID": "CA0008097",
+        "vol": "GA000",
+        "type": "non-textbody",
+        "title": "中國佛寺志編輯說明",
+        "juans": 1,
+        "cjk_chars": 419,
+        "en_words": 63,
+        "byline": "財團法人佛教電子佛典基金會",
+        "dynasty": "民國",
+        "time_from": 1912,
+        "contributors": [
+            {
+                "name": "財團法人佛教電子佛典基金會"
+            }
+        ]
+    }
+}
