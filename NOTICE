@@ -1,0 +1,41 @@
+CBETA-Zen 版权与数据授权声明 (NOTICE)
+=====================================
+
+1. 软件代码许可
+----------------
+本项目的 Go 后端代码、前端 HTML/CSS/JS 代码与构建脚本采用 MIT License 开源（见 LICENSE 文件）。
+
+第三方开源依赖：
+- modernc.org/sqlite (BSD-3-Clause)：纯 Go 实现的 SQLite 驱动，内嵌 SQLite（Public Domain）。
+- github.com/liuzl/gocc (Apache-2.0)：OpenCC 简繁转换的纯 Go 实现。
+
+2. CBETA 佛典原始数据（重要：非商业使用限制）
+----------------------------------------------
+本软件使用的原始佛典数据来自中华电子佛典协会（CBETA）公开项目：
+- 仓库地址：https://github.com/cbeta-org/xml-p5
+- 数据授权：一般数据采用 CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享 4.0 国际许可协议），
+  详见各 XML 文件 <teiHeader> 内的 <licence> 声明。
+
+特殊作品集的独立授权约定（摘自 CBETA 版权声明）：
+- 印顺法师著作集：由印顺文教基金会授权，限非商业使用。
+- 吕澂著作：限非商业使用。
+- 太虚法师著作：依原出版方授权声明处理。
+- 演培法师著作：由演培法师纪念堂授权，限非商业使用。
+
+使用本项目数据库（无论是 Release 提供的 cbeta-zen.db 还是自行构建的数据库）即表示您同意：
+- 仅限个人学习、佛教研究、教学与非营利用途，不得用于商业收费服务或商业盈利项目。
+- 公开分享衍生成果时，须注明 CBETA 来源（含「CBETA 中华电子佛典协会」字样与 www.cbeta.org 链接），
+  并遵循 CC BY-NC-SA 4.0 的「非商业性」与「相同方式共享」条款。
+
+3. DILA 佛學研究權威資料庫（Authority-Databases）
+---------------------------------------------------
+本仓库 metadata/Authority-Databases/ 目录内包含法鼓文理學院圖書資訊館维护的权威经录与人物/地名元数据子集：
+- 项目主页：http://authority.dila.edu.tw/ 与 https://github.com/DILA-edu/Authority-Databases
+- 授权方式：Creative Commons Attribution-ShareAlike 3.0 Unported（CC BY-SA 3.0）
+- 对应许可证全文已随附于 metadata/Authority-Databases/COPYING.rst。
+
+4. CBETA 部类目录与缺字表
+---------------------------
+- metadata/catalog-data/bulei.txt：来自 CBETA 官方阅读器部类目录（https://github.com/heavenchou/cbwork-bin）。
+- metadata/catalog-data/cbeta_gaiji.json：来自 CBETA 外字项目（https://github.com/cbeta-org/cbeta_gaiji），
+  外字数据同样遵循 CBETA 非商业使用条款。

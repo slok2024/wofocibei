@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Building CBETA-Zen SQLite database from xml-p5 ...
+echo Auto-detecting xml-p5 and bundled metadata folder...
+"%~dp0bin\builddb-64.exe" -workers 3 -batch 60000 -fts-optimize=false
+pause
